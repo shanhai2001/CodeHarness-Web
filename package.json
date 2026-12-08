@@ -3,6 +3,10 @@
   "version": "0.5.0",
   "type": "module",
   "description": "Web UI for CodeHarness AI Coding Assistant",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shanhai2001/CodeHarness-Web.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",

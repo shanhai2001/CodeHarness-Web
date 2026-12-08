@@ -99,8 +99,10 @@ contracts/            # OpenAPI 快照
 
 ## 相关项目
 
-- 后端：CodeHarness（GitHub 地址待发布后补充）
+- 后端：[CodeHarness](https://github.com/shanhai2001/CodeHarness)
 - 工作空间说明：由 CodeHarness-One 顶层文档维护
+
+前端仓库：https://github.com/shanhai2001/CodeHarness-Web
 
 ## 许可证
 
